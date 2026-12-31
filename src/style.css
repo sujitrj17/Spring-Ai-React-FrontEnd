@@ -1,0 +1,9 @@
+:root { color-scheme: light dark; }
+body { font: 16px system-ui; max-width: 760px; margin: auto; padding: 16px; }
+nav { display: flex; gap: 4px; flex-wrap: wrap; }
+button { padding: 8px 14px; cursor: pointer; }
+nav button.on { font-weight: 700; border-bottom: 3px solid #2e7d32; }
+form { display: flex; gap: 6px; margin: 14px 0; }
+input { flex: 1; padding: 8px; }
+.out { white-space: pre-wrap; border: 1px solid #888; border-radius: 6px; padding: 12px; min-height: 120px; }
+small { display: block; margin-top: 6px; opacity: .7; }
